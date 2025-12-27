@@ -51,8 +51,8 @@ dependencies {
 	//modImplementation include("eu.pb4:factorytools:0.7.0+1.21.6")
 
 	// Trinkets
-	modImplementation "eu.pb4.polyport:trinkets:${project.trinkets_version}"
-	
+	modImplementation files("/libs/trinkets-3.11.0-beta.1+polymerport.3.jar")
+
 }
 
 processResources {
